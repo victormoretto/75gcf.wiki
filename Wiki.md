@@ -1,9 +1,9 @@
-Versao 1.0 - Tabuada e Fatorial
-Versao 1.1 - Bascara
-Versao 1.2 - Pitagoras
+# Versao 1.0 - Tabuada e Fatorial
+# ## Versao 1.1 - Bascara
+# Versao 1.2 - Pitagoras
 
 
-Log das comandos executados:
+# Log das comandos executados:
 C:\temp\Git>git clone https://github.com/victormoretto/75gcf
 Cloning into '75gcf'...
 warning: You appear to have cloned an empty repository.
