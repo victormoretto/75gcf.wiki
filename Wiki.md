@@ -1,5 +1,5 @@
 # Versao 1.0 - Tabuada e Fatorial
-# ## Versao 1.1 - Bascara
+# Versao 1.1 - Bascara
 # Versao 1.2 - Pitagoras
 
 
